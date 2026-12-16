@@ -1,0 +1,6 @@
+{
+  "name": "LifeLens AI",
+  "description": "Your memories, just one question away. An AI-powered personal memory search engine and archival dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
